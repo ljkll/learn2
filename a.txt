@@ -1,2 +1,2 @@
-function01 line1
-function01 line2
+function01 line1 v2
+function01 line2 v2
