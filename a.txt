@@ -1,1 +1,2 @@
-master line1
+function01 line1
+function01 line2
